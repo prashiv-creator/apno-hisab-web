@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Apno Hisab</title>
   <meta name="description"
-    content="Privacy Policy for Apno Hisab: Auto Spend &amp; Khata. 100% on-device SMS &amp; notification parsing, zero ads, zero raw SMS uploads, and 1-tap full account deletion." />
+    content="Privacy Policy for Apno Hisab: Auto Spend &amp; Khata. 100% on-device SMS &amp; notification parsing, native Biometric App Lock, local Auto-Category Rules, zero ads, and 1-tap full account deletion." />
   <meta name="theme-color" content="#0F172A" />
   <link rel="icon" type="image/png" href="./logo.png" />
 
@@ -34,7 +34,6 @@
       --radius-lg: 20px;
       --radius-md: 14px;
       --shadow-sm: 0 4px 16px rgba(15, 23, 42, 0.05);
-      --shadow-md: 0 14px 36px rgba(15, 23, 42, 0.08);
     }
 
     * {
@@ -69,7 +68,6 @@
       text-decoration: none;
     }
 
-    /* Ambient Background */
     .bg-glow {
       position: fixed;
       inset: 0;
@@ -382,7 +380,6 @@
       border-radius: 6px;
     }
 
-    /* Callout Boxes */
     .callout-teal {
       margin-top: 16px;
       background: var(--bg-soft);
@@ -473,7 +470,6 @@
       transform: translateY(0);
     }
 
-    /* Responsive */
     @media (max-width: 768px) {
       .pillars-grid {
         grid-template-columns: 1fr;
@@ -516,6 +512,7 @@
         <span class="font-heading">Apno <em>Hisab</em></span>
       </a>
       <div class="nav-actions">
+        <a href="./releases.html" class="back-link">Releases</a>
         <a href="./index.html" class="back-link">← Back to Apno Hisab</a>
         <a href="https://github.com/prashiv-creator/apno-hisab-web/releases/download/v2.2.0/ApnoHisab-v2.2.0.apk"
           class="nav-cta js-apk-link">
@@ -530,47 +527,50 @@
     <section class="policy-hero reveal visible">
       <div class="trust-pill">
         <span>🔒</span>
-        <span>Privacy-First • Zero Ads • On-Device Parsing</span>
+        <span>Privacy-First • Native Biometric Lock • Zero Ads</span>
       </div>
 
       <h1>Privacy Policy</h1>
 
       <p class="meta-line">
-        Last updated: <strong>December 19, 2026</strong> &bull; App: <strong>Apno Hisab: Auto Spend &amp; Khata (<span
+        Last updated: <strong>December 20, 2026</strong> &bull; App: <strong>Apno Hisab: Auto Spend &amp; Khata (<span
             class="js-app-ver">v2.2.0</span>)</strong>
       </p>
 
       <p class="intro-lead">
         Apno Hisab is built as a privacy-first, ad-free personal finance and Khata app. We do not sell your data, show
-        third-party ads, or upload your raw SMS messages or raw notifications to any server.
+        third-party ads, access your biometric templates, or upload your raw SMS messages or raw notifications to any
+        server.
       </p>
 
-      <!-- 3-Second Privacy Summary -->
+      <!-- 3-Pillar Privacy Summary -->
       <div class="pillars-grid">
         <div class="pillar-card">
           <div class="pillar-icon">📱</div>
           <h3>100% On-Device Parsing</h3>
-          <p>SMS and UPI notifications are parsed locally on your phone. Raw message text never leaves your device.</p>
+          <p>SMS, UPI alerts, and Auto-Category Rules run locally on your phone. Raw text never leaves your device.</p>
         </div>
         <div class="pillar-card">
-          <div class="pillar-icon">🚫</div>
-          <h3>Zero Ads or Trackers</h3>
-          <p>No advertising SDKs, no third-party analytics trackers, and zero data sharing with lenders or agencies.</p>
+          <div class="pillar-icon">🔐</div>
+          <h3>OS-Level Biometric Lock</h3>
+          <p>Fingerprint, Face, and PIN unlock are handled exclusively by Android OS — we never see or store biometric
+            data.</p>
         </div>
         <div class="pillar-card">
           <div class="pillar-icon">🗑️</div>
           <h3>1-Tap Full Deletion</h3>
-          <p>Permanently wipe your login account and all cloud records anytime directly from your Profile menu.</p>
+          <p>Zero ads or trackers, and you can permanently wipe your account and all cloud records anytime.</p>
         </div>
       </div>
 
       <!-- Quick Jump Links -->
       <nav class="toc-strip" aria-label="Policy sections">
         <a href="#on-device" class="toc-pill">1. On-Device Parsing</a>
-        <a href="#cloud-data" class="toc-pill">2. Private Cloud Data</a>
-        <a href="#no-sharing" class="toc-pill">3. No Ads or Sharing</a>
-        <a href="#deletion" class="toc-pill">4. Account Deletion</a>
-        <a href="#contact" class="toc-pill">5. Contact</a>
+        <a href="#biometrics-local" class="toc-pill">2. Biometrics &amp; Local Rules</a>
+        <a href="#cloud-data" class="toc-pill">3. Private Cloud Data</a>
+        <a href="#no-sharing" class="toc-pill">4. No Ads or Sharing</a>
+        <a href="#deletion" class="toc-pill">5. Account Deletion</a>
+        <a href="#contact" class="toc-pill">6. Contact</a>
       </nav>
     </section>
 
@@ -592,10 +592,29 @@
         </ul>
       </article>
 
-      <!-- Section 2 -->
-      <article class="policy-card reveal" id="cloud-data">
+      <!-- Section 2 (New) -->
+      <article class="policy-card reveal" id="biometrics-local">
         <div class="policy-card-head">
           <div class="sec-num">2</div>
+          <h2>Biometric App Lock &amp; Local Device Storage</h2>
+        </div>
+        <ul class="policy-list">
+          <li><strong>Native OS Biometrics Only:</strong> When you enable <em>Vault → App Lock Security</em>,
+            authentication (Fingerprint, Face Unlock, or Device PIN fallback) is performed strictly by the Android
+            operating system via native local authentication APIs. Apno Hisab only receives a pass/fail signal and
+            <strong>never accesses, collects, or transmits</strong> your fingerprint, face data, or device PIN.</li>
+          <li><strong>Local Auto-Category Rules:</strong> Custom merchant-to-category keyword rules you create in
+            <em>Vault → Auto-Category Rules</em> are stored exclusively on your device (local <code>AsyncStorage</code>)
+            and applied locally during background queue sync, SMS Inbox sync, and Quick Add.</li>
+          <li><strong>Local Preferences:</strong> App lock preference, display theme (System / Light / Dark), and
+            pending offline capture queues remain isolated inside private app storage on your phone.</li>
+        </ul>
+      </article>
+
+      <!-- Section 3 -->
+      <article class="policy-card reveal" id="cloud-data">
+        <div class="policy-card-head">
+          <div class="sec-num">3</div>
           <h2>Data Stored in Your Private Cloud Account</h2>
         </div>
         <p>
@@ -617,10 +636,10 @@
         </div>
       </article>
 
-      <!-- Section 3 -->
+      <!-- Section 4 -->
       <article class="policy-card reveal" id="no-sharing">
         <div class="policy-card-head">
-          <div class="sec-num">3</div>
+          <div class="sec-num">4</div>
           <h2>No Sharing, No Ads, No Trackers</h2>
         </div>
         <p>
@@ -629,10 +648,10 @@
         </p>
       </article>
 
-      <!-- Section 4 -->
+      <!-- Section 5 -->
       <article class="policy-card reveal" id="deletion">
         <div class="policy-card-head">
-          <div class="sec-num">4</div>
+          <div class="sec-num">5</div>
           <h2>Account &amp; Data Deletion</h2>
         </div>
         <p>
@@ -645,10 +664,10 @@
         </div>
       </article>
 
-      <!-- Section 5 -->
+      <!-- Section 6 -->
       <article class="policy-card reveal" id="contact">
         <div class="policy-card-head">
-          <div class="sec-num">5</div>
+          <div class="sec-num">6</div>
           <h2>Contact &amp; Support</h2>
         </div>
         <p>
