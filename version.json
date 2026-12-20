@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 2,
-  "latestVersionName": "2.2.0",
-  "apkUrl": "https://github.com/prashiv-creator/apno-hisab-web/releases/download/v2.2.0/ApnoHisab-v2.2.0.apk",
+  "latestVersionCode": 3,
+  "latestVersionName": "2.2.1",
+  "apkUrl": "https://github.com/prashiv-creator/apno-hisab-web/releases/download/v2.2.1/ApnoHisab-v2.2.1.apk",
   "forceUpdate": false,
-  "changelog": "Public multi-user release with Google/Email login, 100% on-device parsing, local offline queue, and account deletion."
+  "changelog": "Added Biometric / Fingerprint App Lock, Auto-Category Rules, Dark Mode Profile sheet, Editable Display Name, and 1-tap Bug Report & Share."
 }
