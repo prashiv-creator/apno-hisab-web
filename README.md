@@ -25,6 +25,14 @@
 
 ---
 
+## 📸 App Preview
+
+| Spends Mode | Khata+ Mode (Udhaar) | Dark Mode (Profile) | Vault & Engines |
+| :---: | :---: | :---: | :---: |
+| <img src="./screenshots/spends.png" width="200" alt="Spends Home" /> | <img src="./screenshots/khata.png" width="200" alt="Khata+ Udhaar" /> | <img src="./screenshots/dark-mode.png" width="200" alt="Dark Mode Profile" /> | <img src="./screenshots/vault.png" width="200" alt="Vault Tab" /> |
+
+---
+
 ## ✨ Why Apno Hisab?
 
 Apno Hisab automatically tracks your **Bank SMS**, **UPI**, and **Credit Card** spends directly on your phone — with a clean dual-mode switcher between daily **Spends** and **Khata+ (EMIs & Udhaar)**.
