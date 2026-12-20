@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Apno Hisab — Auto Spend &amp; Khata (Android APK)</title>
   <meta name="description"
-    content="100% On-Device Parsing • Zero Ads • Made for India. Automatically track Indian Bank SMS, UPI, and Credit Card spends with a clean Spends ↔ Khata+ dual-mode switcher." />
+    content="100% On-Device Parsing • Biometric App Lock • Auto-Category Rules • Zero Ads. Automatically track Indian Bank SMS, UPI, and Credit Card spends with Spends ↔ Khata+." />
   <meta name="theme-color" content="#0F172A" />
   <link rel="icon" type="image/png" href="./logo.png" />
 
@@ -67,7 +67,6 @@
       text-decoration: none;
     }
 
-    /* Subtle Ambient Background */
     .bg-glow {
       position: fixed;
       inset: 0;
@@ -236,7 +235,6 @@
       margin-bottom: 18px;
     }
 
-    /* Primary Button with Shimmer Sweep */
     .btn-primary {
       position: relative;
       overflow: hidden;
@@ -533,7 +531,6 @@
       color: var(--teal);
     }
 
-    /* Floating Notification Pills */
     .float-pill {
       position: absolute;
       z-index: 3;
@@ -1180,7 +1177,7 @@
       </a>
       <nav class="nav-links">
         <a href="#features">Features</a>
-        <a href="#screenshots">Screenshots</a>
+        <a href="./releases.html">Releases</a>
         <a href="#install">How to Install</a>
         <a href="./privacy.html">Privacy Policy</a>
         <a href="https://github.com/prashiv-creator/apno-hisab-web/releases/download/v2.2.0/ApnoHisab-v2.2.0.apk"
@@ -1197,7 +1194,7 @@
       <div class="reveal visible">
         <div class="trust-pill">
           <span class="pulse-dot"></span>
-          <span>100% On-Device Parsing • Zero Ads • Made for India 🇮🇳</span>
+          <span>100% On-Device Parsing • Biometric Lock • Zero Ads 🇮🇳</span>
         </div>
 
         <h1>
@@ -1205,8 +1202,8 @@
         </h1>
 
         <p class="subtitle">
-          Automatically tracks Indian Bank SMS, UPI apps, and Credit Card spends directly on your phone — with a clean
-          dual-mode switcher for EMIs &amp; Udhaar Khata.
+          Automatically tracks Indian Bank SMS, UPI apps, and Credit Card spends directly on your phone — with Biometric
+          App Lock, custom Auto-Category Rules, and a clean Spends ↔ Khata+ switcher.
         </p>
 
         <div class="cta-row">
@@ -1238,7 +1235,7 @@
           <div class="pill-icon">⚡</div>
           <div>
             <strong>Swiggy • ₹240</strong>
-            <div style="color:#64748B;font-size:0.7rem;">Auto-logged on-device</div>
+            <div style="color:#64748B;font-size:0.7rem;">Auto-categorized: Food</div>
           </div>
         </div>
 
@@ -1287,7 +1284,7 @@
                 <div class="mock-item">
                   <div>
                     <strong>Chai Point</strong>
-                    <small>UPI • PhonePe</small>
+                    <small>UPI • Auto-Rule: Food</small>
                   </div>
                   <span class="amt-red">-₹120</span>
                 </div>
@@ -1303,10 +1300,10 @@
         </div>
 
         <div class="float-pill bottom-right">
-          <div class="pill-icon">🛡</div>
+          <div class="pill-icon">🔒</div>
           <div>
-            <strong>Zero Raw SMS</strong>
-            <div style="color:#64748B;font-size:0.7rem;">Parsed 100% locally</div>
+            <strong>Biometric Lock</strong>
+            <div style="color:#64748B;font-size:0.7rem;">Fingerprint &amp; PIN ready</div>
           </div>
         </div>
       </div>
@@ -1354,7 +1351,7 @@
       <div class="section-header reveal">
         <span class="section-tag">Why Apno Hisab?</span>
         <h2>Built for Indian money habits, without the clutter</h2>
-        <p>No loan spam, no ads, and no raw SMS uploads — just fast, automatic clarity over your daily spends and khata.
+        <p>No loan spam, no ads, and no raw SMS uploads — just fast, private clarity over your daily spends and khata.
         </p>
       </div>
 
@@ -1374,31 +1371,31 @@
         </article>
 
         <article class="feature-card reveal">
+          <div class="f-icon">🔐</div>
+          <h3>Biometric / PIN App Lock</h3>
+          <p>Protect your financial data with native Fingerprint, Face Unlock, or Device PIN — auto-locks on launch and
+            after 10s in background.</p>
+        </article>
+
+        <article class="feature-card reveal">
+          <div class="f-icon">🏷️</div>
+          <h3>Auto-Category Rules</h3>
+          <p>Save custom merchant keywords (like <em>chai</em>, <em>dmart</em>, <em>netflix</em>) locally in Vault —
+            auto-applied across SMS, UPI, Inbox sync &amp; Quick Add.</p>
+        </article>
+
+        <article class="feature-card reveal">
           <div class="f-icon">🛡</div>
           <h3>100% On-Device Privacy</h3>
-          <p>Raw SMS &amp; notification text never leaves your phone. Only structured expense fields sync safely to your
-            private account.</p>
+          <p>Raw SMS &amp; notification text never leaves your phone. Secured with Native Google Sign-In, 6-digit Email
+            OTP &amp; per-user cloud RLS.</p>
         </article>
 
         <article class="feature-card reveal">
           <div class="f-icon">💳</div>
-          <h3>Smart Card &amp; Budget Alerts</h3>
-          <p>Tracks unbilled card spend, 30% CIBIL utilization warnings, 75% / 90% monthly budget alerts &amp; due-date
-            reminders.</p>
-        </article>
-
-        <article class="feature-card reveal">
-          <div class="f-icon">🔐</div>
-          <h3>Native Google + Email OTP</h3>
-          <p>Instant 1-tap Android Google account picker with zero browser redirects, plus a clean 6-digit Email OTP
-            fallback.</p>
-        </article>
-
-        <article class="feature-card reveal">
-          <div class="f-icon">🌗</div>
-          <h3>Profile + Vault Control</h3>
-          <p>System / Light / Dark Mode, UPI ID, CSV Statement Export, automatic in-app update checker &amp; 1-tap
-            account deletion.</p>
+          <h3>Smart Alerts &amp; Vault Control</h3>
+          <p>30% CIBIL utilization warnings, 75%/90% budget alerts, System/Light/Dark Mode, CSV statement export &amp;
+            1-tap account deletion.</p>
         </article>
       </div>
     </div>
@@ -1468,7 +1465,8 @@
           <p class="shot-desc">System, Light and Dark themes designed to stay crisp and easy on the eyes.</p>
         </article>
 
-        <article class="shot-card" data-caption="Vault Tab — Tracking engines, Battery settings &amp; CSV Export">
+        <article class="shot-card"
+          data-caption="Vault Tab — Biometric Lock, Auto-Category Rules, Tracking &amp; CSV Export">
           <div class="shot-bezel">
             <img src="./screenshots/vault.png" alt="Apno Hisab Vault Tab screenshot" loading="lazy"
               onerror="this.parentElement.classList.add('img-missing')" />
@@ -1479,9 +1477,9 @@
           </div>
           <div class="shot-meta">
             <h3>Vault Control</h3>
-            <span class="shot-badge">Privacy Hub</span>
+            <span class="shot-badge">Security Hub</span>
           </div>
-          <p class="shot-desc">Notification Listener, Auto-SMS status, Battery settings, Cards and CSV export.</p>
+          <p class="shot-desc">Biometric App Lock, Auto-Category Rules, SMS/Notification engines &amp; CSV export.</p>
         </article>
       </div>
 
@@ -1613,7 +1611,7 @@
         <span class="amt-red">-₹1,500</span>
       </div>
       <div class="mock-item">
-        <div><strong>Chai Point</strong><small>UPI • PhonePe</small></div>
+        <div><strong>Chai Point</strong><small>UPI • Auto-Rule: Food</small></div>
         <span class="amt-red">-₹120</span>
       </div>`;
 
@@ -1704,7 +1702,6 @@
       dots.forEach((d, i) => d.classList.toggle('active', i === idx));
     }, { passive: true });
 
-    // Tap/Click to Zoom Lightbox
     const lightbox = document.getElementById('lightbox');
     const lightboxImg = document.getElementById('lightboxImg');
     const lightboxCaption = document.getElementById('lightboxCaption');
