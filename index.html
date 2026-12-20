@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apno Hisab — Auto Spend &amp; Khata (Android APK)</title>
+  <meta name="description" content="Apno Hisab automatically tracks your Bank SMS, UPI, and Credit Card spends 100% on-device — plus EMIs & Udhaar Khata. Zero ads. Free Android APK." />
+  <link rel="icon" type="image/png" href="./logo.png" />
+  <style>
+    :root {
+      --navy: #0F172A;
+      --teal: #0D9488;
+      --teal-dark: #0B7A70;
+      --teal-soft: #E6F7F5;
+      --bg: #F4F6F9;
+      --surface: #FFFFFF;
+      --border: #E2E7EF;
+      --muted: #64748B;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--navy);
+      line-height: 1.55;
+    }
+    .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+    header {
+      padding: 20px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 19px;
+    }
+    .brand img { width: 38px; height: 38px; border-radius: 10px; }
+    .nav-link {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .nav-link:hover { color: var(--teal); }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 44px 32px;
+      text-align: center;
+      margin: 16px 0 32px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.04);
+    }
+    .hero-logo {
+      width: 92px;
+      height: 92px;
+      border-radius: 22px;
+      margin-bottom: 18px;
+      box-shadow: 0 8px 24px rgba(13, 148, 136, 0.18);
+    }
+    .trust-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--teal-soft);
+      color: var(--teal-dark);
+      font-weight: 700;
+      font-size: 12px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: clamp(28px, 5vw, 44px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      margin-bottom: 12px;
+    }
+    h1 span { color: var(--teal); }
+    .subtitle {
+      max-width: 600px;
+      margin: 0 auto 28px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .download-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--navy);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 16px;
+      padding: 15px 30px;
+      border-radius: 14px;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .download-btn:hover { background: var(--teal); transform: translateY(-1px); }
+    .meta-row {
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .section-title {
+      font-size: 22px;
+      font-weight: 800;
+      margin-bottom: 16px;
+      letter-spacing: -0.01em;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+    }
+    .card h3 { font-size: 16px; margin-bottom: 6px; }
+    .card p { font-size: 14px; color: var(--muted); }
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      background: var(--teal);
+      color: #FFF;
+      font-weight: 800;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0 40px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    footer a { color: var(--teal-dark); text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="./index.html">
+        <img src="./logo.png" alt="Apno Hisab Logo" />
+        <span>Apno Hisab</span>
+      </a>
+      <a class="nav-link" href="./privacy.html">Privacy Policy</a>
+    </header>
+
+    <section class="hero">
+      <img class="hero-logo" src="./logo.png" alt="Apno Hisab App Icon" />
+      <div class="trust-pill">🔒 100% On-Device Parsing &bull; Zero Ads &bull; Private Cloud</div>
+      <h1>Your Auto <span>Spend &amp; Khata</span> Companion</h1>
+      <p class="subtitle">
+        Automatically tracks Indian Bank SMS, UPI apps, and Credit Card spends directly on your phone — with a clean dual-mode switcher for EMIs &amp; Udhaar Khata.
+      </p>
+      <a
+        class="download-btn"
+        href="https://github.com/prashiv-creator/apno-hisab-web/releases/download/v2.2.0/ApnoHisab-v2.2.0.apk"
+      >
+        <span>⬇ Download Android APK (v2.2.0)</span>
+      </a>
+      <div class="meta-row">
+        Android 8.0+ &bull; Signed Release APK &bull; 26 MB &bull; Free &amp; Ad-Free
+      </div>
+    </section>
+
+    <h2 class="section-title">Why Apno Hisab?</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>⚡ Auto-SMS + UPI Capture</h3>
+        <p>Reads bank SMS and payment notifications from GPay, PhonePe, Paytm, Amazon Pay, BHIM, HDFC, SBI, ICICI, Axis, Kotak, CRED &amp; OneCard.</p>
+      </div>
+      <div class="card">
+        <h3>🔄 Spends &harr; Khata+ Mode</h3>
+        <p>Switch cleanly between monthly spends, cards &amp; budgets — and your EMIs, subscriptions &amp; friends’ Udhaar ledger.</p>
+      </div>
+      <div class="card">
+        <h3>🛡 Zero Raw SMS in Cloud</h3>
+        <p>All SMS and notification parsing happens 100% locally on your device. Only structured expense fields sync to your private account.</p>
+      </div>
+      <div class="card">
+        <h3>💳 Smart Card Alerts</h3>
+        <p>Tracks unbilled spend, 30% CIBIL utilization warning, budget alerts (75% / 90%), and due-date reminders automatically.</p>
+      </div>
+    </div>
+
+    <h2 class="section-title">How to Install (3 Simple Steps)</h2>
+    <div class="steps">
+      <div class="card">
+        <div class="step-num">1</div>
+        <h3>Download the APK</h3>
+        <p>Tap the button above to download <strong>ApnoHisab-v2.2.0.apk</strong> to your Android phone.</p>
+      </div>
+      <div class="card">
+        <div class="step-num">2</div>
+        <h3>Allow Unknown Sources</h3>
+        <p>Open the downloaded file. If Android asks, tap <strong>Settings &rarr; Allow from this source</strong> for your browser.</p>
+      </div>
+      <div class="card">
+        <div class="step-num">3</div>
+        <h3>Sign In &amp; Enable Tracking</h3>
+        <p>Sign in with Google or Email OTP, grant SMS &amp; Notification Access, and start auto-tracking immediately.</p>
+      </div>
+    </div>
+
+    <footer>
+      <p>
+        &copy; 2026 Apno Hisab &bull; Built by <strong>@prashiv</strong> &bull; Made for India &bull;
+        <a href="./privacy.html">Privacy Policy</a> &bull;
+        <a href="./version.json">Release Feed</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
