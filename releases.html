@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Releases &amp; Changelog — Apno Hisab</title>
+    <meta name="description"
+        content="Version history and changelog for Apno Hisab: Auto Spend &amp; Khata (Android APK) — from v1.0.0 to v2.2.1 with Biometric Lock and Auto-Category Rules." />
+    <meta name="theme-color" content="#0F172A" />
+    <link rel="icon" type="image/png" href="./logo.png" />
+
+    <!-- Brand Fonts: Plus Jakarta Sans (Heading) + Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+        rel="stylesheet" />
+
+    <style>
+        :root {
+            --navy: #0F172A;
+            --navy-soft: #1E293B;
+            --teal: #0D9488;
+            --teal-light: #14B8A6;
+            --teal-tint: rgba(13, 148, 136, 0.1);
+            --slate: #475569;
+            --muted: #64748B;
+            --border: #E2E8F0;
+            --bg: #FFFFFF;
+            --bg-soft: #F8FAFC;
+            --radius-lg: 20px;
+            --radius-md: 14px;
+            --shadow-sm: 0 4px 16px rgba(15, 23, 42, 0.05);
+            --shadow-md: 0 18px 40px rgba(15, 23, 42, 0.08);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--navy);
+            background: var(--bg);
+            line-height: 1.65;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1,
+        h2,
+        h3,
+        .font-heading {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            letter-spacing: -0.025em;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .bg-glow {
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            pointer-events: none;
+            background:
+                radial-gradient(620px circle at 12% 8%, rgba(13, 148, 136, 0.09), transparent 60%),
+                radial-gradient(680px circle at 88% 16%, rgba(15, 23, 42, 0.05), transparent 60%);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .nav-container {
+            width: 100%;
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Sticky Glassmorphic Navbar */
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            background: rgba(255, 255, 255, 0.84);
+            border-bottom: 1px solid rgba(226, 232, 240, 0.75);
+            transition: box-shadow 0.25s ease;
+        }
+
+        .navbar.scrolled {
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+        }
+
+        .nav-inner {
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 800;
+            font-size: 1.15rem;
+        }
+
+        .brand img {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            object-fit: cover;
+            box-shadow: 0 4px 10px rgba(15, 23, 42, 0.12);
+        }
+
+        .brand span em {
+            font-style: normal;
+            color: var(--teal);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+            font-size: 0.92rem;
+            font-weight: 500;
+            color: var(--slate);
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active-link {
+            color: var(--teal);
+            font-weight: 600;
+        }
+
+        .nav-cta {
+            padding: 9px 16px;
+            border-radius: 10px;
+            background: var(--navy);
+            color: #fff !important;
+            font-weight: 600;
+            font-size: 0.88rem;
+            transition: transform 0.2s ease, background 0.2s ease;
+        }
+
+        .nav-cta:hover {
+            background: var(--teal);
+            transform: translateY(-1px);
+        }
+
+        /* Hero */
+        .release-hero {
+            padding: 58px 0 42px;
+            text-align: center;
+        }
+
+        .trust-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 7px 14px;
+            border-radius: 999px;
+            background: var(--teal-tint);
+            border: 1px solid rgba(13, 148, 136, 0.22);
+            color: var(--teal);
+            font-size: 0.82rem;
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+
+        .pulse-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--teal);
+            box-shadow: 0 0 0 0 rgba(13, 148, 136, 0.55);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(13, 148, 136, 0.55);
+            }
+
+            70% {
+                box-shadow: 0 0 0 9px rgba(13, 148, 136, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(13, 148, 136, 0);
+            }
+        }
+
+        .release-hero h1 {
+            font-size: clamp(2rem, 4.2vw, 3rem);
+            font-weight: 800;
+            color: var(--navy);
+            margin-bottom: 14px;
+        }
+
+        .release-hero p {
+            max-width: 600px;
+            margin: 0 auto 24px;
+            color: var(--slate);
+            font-size: 1.02rem;
+        }
+
+        /* Vertical Timeline */
+        .timeline-wrap {
+            position: relative;
+            padding: 10px 0 72px;
+        }
+
+        .timeline-wrap::before {
+            content: '';
+            position: absolute;
+            left: 20px;
+            top: 16px;
+            bottom: 84px;
+            width: 2px;
+            background: linear-gradient(180deg, var(--teal) 0%, #CBD5E1 100%);
+        }
+
+        .release-item {
+            position: relative;
+            padding-left: 56px;
+            margin-bottom: 28px;
+        }
+
+        .release-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .timeline-node {
+            position: absolute;
+            left: 11px;
+            top: 26px;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: #fff;
+            border: 4px solid #94A3B8;
+            z-index: 2;
+        }
+
+        .release-item.is-latest .timeline-node {
+            border-color: var(--teal);
+            background: var(--teal);
+            box-shadow: 0 0 0 6px rgba(13, 148, 136, 0.18);
+        }
+
+        .release-card {
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 26px 28px;
+            box-shadow: var(--shadow-sm);
+            transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .release-card:hover {
+            transform: translateY(-3px);
+            border-color: rgba(13, 148, 136, 0.4);
+            box-shadow: var(--shadow-md);
+        }
+
+        .release-item.is-latest .release-card {
+            border-color: rgba(13, 148, 136, 0.45);
+            background: linear-gradient(180deg, #FFFFFF 0%, #F0FDFA 100%);
+        }
+
+        .card-top {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .ver-group {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .ver-tag {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 800;
+            color: var(--navy);
+        }
+
+        .badge {
+            font-size: 0.72rem;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 999px;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+
+        .badge-latest {
+            background: var(--teal);
+            color: #fff;
+        }
+
+        .badge-major {
+            background: var(--navy);
+            color: #fff;
+        }
+
+        .badge-soft {
+            background: var(--bg-soft);
+            border: 1px solid var(--border);
+            color: var(--slate);
+        }
+
+        .release-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 12px;
+        }
+
+        .change-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+        }
+
+        .change-list li {
+            position: relative;
+            padding-left: 22px;
+            font-size: 0.94rem;
+            color: var(--slate);
+        }
+
+        .change-list li::before {
+            content: '✔';
+            position: absolute;
+            left: 0;
+            top: 1px;
+            color: var(--teal);
+            font-weight: 700;
+            font-size: 0.84rem;
+        }
+
+        .change-list strong {
+            color: var(--navy);
+        }
+
+        .release-actions {
+            margin-top: 20px;
+            padding-top: 16px;
+            border-top: 1px solid rgba(13, 148, 136, 0.18);
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .btn-download {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 20px;
+            border-radius: 12px;
+            background: var(--navy);
+            color: #fff;
+            font-weight: 700;
+            font-size: 0.9rem;
+            transition: transform 0.2s ease, background 0.2s ease;
+        }
+
+        .btn-download:hover {
+            background: var(--teal);
+            transform: translateY(-2px);
+        }
+
+        .btn-ghost {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 10px 16px;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            background: #fff;
+            color: var(--navy);
+            font-weight: 600;
+            font-size: 0.88rem;
+            transition: border-color 0.2s ease, color 0.2s ease;
+        }
+
+        .btn-ghost:hover {
+            border-color: var(--teal);
+            color: var(--teal);
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid var(--border);
+            background: var(--bg-soft);
+            padding: 34px 0 42px;
+            text-align: center;
+            font-size: 0.88rem;
+            color: var(--muted);
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 18px;
+            margin-bottom: 10px;
+            font-weight: 500;
+            color: var(--slate);
+        }
+
+        .footer-links a:hover {
+            color: var(--teal);
+        }
+
+        /* Scroll Reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.55s ease, transform 0.55s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (max-width: 768px) {
+            .nav-links a:not(.nav-cta) {
+                display: none;
+            }
+
+            .timeline-wrap::before {
+                left: 14px;
+            }
+
+            .timeline-node {
+                left: 5px;
+            }
+
+            .release-item {
+                padding-left: 42px;
+            }
+
+            .release-card {
+                padding: 20px 18px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation: none !important;
+                transition: none !important;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="bg-glow"></div>
+
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container nav-inner">
+            <a href="./index.html" class="brand">
+                <img src="./logo.png" alt="Apno Hisab Logo" />
+                <span class="font-heading">Apno <em>Hisab</em></span>
+            </a>
+            <nav class="nav-links">
+                <a href="./index.html#features">Features</a>
+                <a href="./releases.html" class="active-link">Releases</a>
+                <a href="./index.html#install">How to Install</a>
+                <a href="./privacy.html">Privacy Policy</a>
+                <a href="https://github.com/prashiv-creator/apno-hisab-web/releases/download/v2.2.0/ApnoHisab-v2.2.0.apk"
+                    class="nav-cta js-apk-link">
+                    Download APK
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Header -->
+    <main class="container">
+        <section class="release-hero reveal visible">
+            <div class="trust-pill">
+                <span class="pulse-dot"></span>
+                <span>Signed Direct APK Releases • Auto Update Ready</span>
+            </div>
+            <h1>Release History</h1>
+            <p>
+                From a basic manual expense tracker in v1.0.0 to a privacy-first, biometric-locked Auto Spend &amp;
+                Khata companion for India.
+            </p>
+        </section>
+
+        <!-- Timeline -->
+        <section class="timeline-wrap" aria-label="Apno Hisab Release Timeline">
+
+            <!-- v2.2.1 -->
+            <article class="release-item is-latest reveal">
+                <div class="timeline-node"></div>
+                <div class="release-card">
+                    <div class="card-top">
+                        <div class="ver-group">
+                            <span class="ver-tag">v2.2.1</span>
+                            <span class="badge badge-latest">Latest</span>
+                        </div>
+                    </div>
+                    <h2 class="release-title">Biometric App Lock &amp; Auto-Category Rules</h2>
+                    <ul class="change-list">
+                        <li><strong>Biometric / PIN App Lock:</strong> Native Fingerprint, Face Unlock, and Device PIN
+                            protection via <em>Vault → App Lock Security</em>. Automatically locks on launch and after
+                            10+ seconds in the background.</li>
+                        <li><strong>Auto-Category Rules:</strong> Save custom merchant keywords (like <em>chai</em>,
+                            <em>dmart</em>, <em>netflix</em>) locally on-device — automatically applied across
+                            background SMS/UPI queue sync, SMS Inbox sync, and Quick Add.</li>
+                    </ul>
+                    <div class="release-actions">
+                        <a href="https://github.com/prashiv-creator/apno-hisab-web/releases/download/v2.2.0/ApnoHisab-v2.2.0.apk"
+                            class="btn-download js-apk-link">
+                            <span>⬇</span>
+                            <span class="js-apk-label">Download Latest APK</span>
+                        </a>
+                        <a href="https://github.com/prashiv-creator/apno-hisab-web/releases" target="_blank"
+                            rel="noopener" class="btn-ghost">
+                            <span>📦</span>
+                            <span>GitHub Releases</span>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- v2.2.0 -->
+            <article class="release-item reveal">
+                <div class="timeline-node"></div>
+                <div class="release-card">
+                    <div class="card-top">
+                        <div class="ver-group">
+                            <span class="ver-tag">v2.2.0</span>
+                            <span class="badge badge-major">Public Release</span>
+                        </div>
+                    </div>
+                    <h2 class="release-title">Multi-User Public APK, Native Auth &amp; Profile/Vault Split</h2>
+                    <ul class="change-list">
+                        <li><strong>1-Tap Native Google Sign-In + Email OTP:</strong> Instant Android account picker
+                            (zero browser redirects) with 6-digit Email OTP fallback and strict per-user cloud RLS.</li>
+                        <li><strong>Zero Raw SMS in Cloud:</strong> 100% on-device parsing with an offline local sync
+                            queue for background captures.</li>
+                        <li><strong>Top Profile Avatar + Vault Tab:</strong> Clean zero-overlap role split with editable
+                            display name, System / Light / Dark Mode, UPI ID, CSV Export, In-App Update Checker, and
+                            1-tap Account Deletion.</li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- v2.1.0 -->
+            <article class="release-item reveal">
+                <div class="timeline-node"></div>
+                <div class="release-card">
+                    <div class="card-top">
+                        <div class="ver-group">
+                            <span class="ver-tag">v2.1.0</span>
+                            <span class="badge badge-soft">Rebrand</span>
+                        </div>
+                    </div>
+                    <h2 class="release-title">Official Rebrand to Apno Hisab</h2>
+                    <ul class="change-list">
+                        <li><strong>New Identity:</strong> Launched the official <strong>Apno Hisab</strong> name,
+                            custom app icon, and Deep Midnight Navy + Emerald Teal design system.</li>
+                        <li><strong>Smarter Filtering:</strong> Added strict promo/OTP/credit filtering and ±2 minute
+                            duplicate transaction deduplication.</li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- v2.0.0 -->
+            <article class="release-item reveal">
+                <div class="timeline-node"></div>
+                <div class="release-card">
+                    <div class="card-top">
+                        <div class="ver-group">
+                            <span class="ver-tag">v2.0.0</span>
+                            <span class="badge badge-major">Major Update</span>
+                        </div>
+                    </div>
+                    <h2 class="release-title">Auto-Tracking Engine &amp; Dual-Mode (Spends ↔ Khata+)</h2>
+                    <ul class="change-list">
+                        <li><strong>Auto-SMS + UPI Notification Listener:</strong> Automatic on-device debit capture for
+                            GPay, PhonePe, Paytm, Amazon Pay, BHIM, HDFC, SBI, ICICI, Axis, Kotak, CRED, and OneCard.
+                        </li>
+                        <li><strong>Dual-Mode Switcher:</strong> Separated daily Spends, Cards, and Budgets from EMIs,
+                            Subscriptions, and Friends' Udhaar ledger.</li>
+                        <li><strong>Smart Alerts:</strong> Added 30% CIBIL credit card utilization warnings and 75% /
+                            90% monthly budget alerts.</li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- v1.0.0 -->
+            <article class="release-item reveal">
+                <div class="timeline-node"></div>
+                <div class="release-card">
+                    <div class="card-top">
+                        <div class="ver-group">
+                            <span class="ver-tag">v1.0.0</span>
+                            <span class="badge badge-soft">Initial</span>
+                        </div>
+                    </div>
+                    <h2 class="release-title">Basic Foundation</h2>
+                    <ul class="change-list">
+                        <li><strong>Core Expense Logging:</strong> Simple manual daily expense entry with basic spending
+                            categories.</li>
+                        <li><strong>Personal Prototype:</strong> Lightweight single-user foundation to track everyday
+                            cash and UPI spends.</li>
+                    </ul>
+                </div>
+            </article>
+
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="nav-container">
+            <div class="footer-links">
+                <a href="./index.html">Home</a>
+                <a href="./privacy.html">Privacy Policy</a>
+                <a href="https://github.com/prashiv-creator/apno-hisab-web/releases" target="_blank"
+                    rel="noopener">Release Feed</a>
+                <a href="mailto:pra.business123@gmail.com">Report Missing Bank / Bug</a>
+            </div>
+            <p>© 2026 <strong>Apno Hisab</strong> • Built by <strong>@prashiv</strong> • Made for India 🇮🇳</p>
+        </div>
+    </footer>
+
+    <script>
+        // 1. Navbar elevation on scroll
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            navbar.classList.toggle('scrolled', window.scrollY > 12);
+        }, { passive: true });
+
+        // 2. Scroll reveal animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+        // 3. Auto-sync latest APK link & version from ./version.json
+        fetch('./version.json', { cache: 'no-store' })
+            .then((res) => res.ok ? res.json() : null)
+            .then((data) => {
+                if (!data || !data.latestVersionName || !data.apkUrl) return;
+                const ver = data.latestVersionName.startsWith('v') ? data.latestVersionName : `v${data.latestVersionName}`;
+                document.querySelectorAll('.js-apk-link').forEach((a) => a.setAttribute('href', data.apkUrl));
+                document.querySelectorAll('.js-apk-label').forEach((el) => el.textContent = `Download Latest APK (${ver})`);
+            })
+            .catch(() => { });
+    </script>
+</body>
+
+</html>
