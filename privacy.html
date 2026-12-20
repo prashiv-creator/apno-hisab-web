@@ -1,58 +1,718 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Apno Hisab</title>
+  <meta name="description"
+    content="Privacy Policy for Apno Hisab: Auto Spend &amp; Khata. 100% on-device SMS &amp; notification parsing, zero ads, zero raw SMS uploads, and 1-tap full account deletion." />
+  <meta name="theme-color" content="#0F172A" />
   <link rel="icon" type="image/png" href="./logo.png" />
+
+  <!-- Brand Fonts: Plus Jakarta Sans (Heading) + Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+
   <style>
-    :root { --navy: #0F172A; --teal: #0D9488; --bg: #F4F6F9; --surface: #FFFFFF; --border: #E2E7EF; --muted: #475569; }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--navy); line-height: 1.65; }
-    .container { max-width: 760px; margin: 0 auto; padding: 28px 20px 60px; }
-    .back { display: inline-block; margin-bottom: 18px; color: var(--teal); text-decoration: none; font-weight: 700; font-size: 14px; }
-    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 32px; }
-    h1 { font-size: 28px; margin-bottom: 6px; }
-    .date { color: var(--muted); font-size: 13px; margin-bottom: 24px; }
-    h2 { font-size: 18px; margin: 24px 0 8px; color: var(--navy); }
-    p, li { font-size: 14.5px; color: var(--muted); margin-bottom: 10px; }
-    ul { padding-left: 20px; margin-bottom: 12px; }
+    :root {
+      --navy: #0F172A;
+      --navy-soft: #1E293B;
+      --teal: #0D9488;
+      --teal-light: #14B8A6;
+      --teal-tint: rgba(13, 148, 136, 0.1);
+      --slate: #475569;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --bg: #FFFFFF;
+      --bg-soft: #F8FAFC;
+      --danger: #DC2626;
+      --danger-tint: rgba(220, 38, 38, 0.07);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --shadow-sm: 0 4px 16px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 14px 36px rgba(15, 23, 42, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--navy);
+      background: var(--bg);
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1,
+    h2,
+    h3,
+    .font-heading {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      letter-spacing: -0.025em;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Ambient Background */
+    .bg-glow {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(620px circle at 10% 8%, rgba(13, 148, 136, 0.09), transparent 60%),
+        radial-gradient(680px circle at 90% 15%, rgba(15, 23, 42, 0.05), transparent 60%);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .nav-container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Sticky Glassmorphic Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: rgba(255, 255, 255, 0.84);
+      border-bottom: 1px solid rgba(226, 232, 240, 0.75);
+      transition: box-shadow 0.25s ease;
+    }
+
+    .navbar.scrolled {
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    }
+
+    .nav-inner {
+      height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.15rem;
+    }
+
+    .brand img {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      object-fit: cover;
+      box-shadow: 0 4px 10px rgba(15, 23, 42, 0.12);
+    }
+
+    .brand span em {
+      font-style: normal;
+      color: var(--teal);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .back-link {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--slate);
+      transition: color 0.2s ease;
+    }
+
+    .back-link:hover {
+      color: var(--teal);
+    }
+
+    .nav-cta {
+      padding: 9px 16px;
+      border-radius: 10px;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 600;
+      font-size: 0.88rem;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .nav-cta:hover {
+      background: var(--teal);
+      transform: translateY(-1px);
+    }
+
+    /* Hero Header */
+    .policy-hero {
+      padding: 56px 0 32px;
+      text-align: center;
+    }
+
+    .trust-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--teal-tint);
+      border: 1px solid rgba(13, 148, 136, 0.22);
+      color: var(--teal);
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .policy-hero h1 {
+      font-size: clamp(2rem, 4vw, 2.9rem);
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .meta-line {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .meta-line strong {
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    .intro-lead {
+      max-width: 680px;
+      margin: 0 auto 30px;
+      font-size: 1.03rem;
+      color: var(--slate);
+    }
+
+    /* 3-Pillar Privacy Highlights */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+
+    .pillar-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px 18px;
+      text-align: left;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.22s ease, border-color 0.22s ease;
+    }
+
+    .pillar-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(13, 148, 136, 0.45);
+    }
+
+    .pillar-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--teal-tint);
+      color: var(--teal);
+      display: grid;
+      place-items: center;
+      font-size: 1.15rem;
+      margin-bottom: 12px;
+    }
+
+    .pillar-card h3 {
+      font-size: 0.96rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .pillar-card p {
+      font-size: 0.84rem;
+      color: var(--slate);
+      line-height: 1.45;
+    }
+
+    /* Quick Jump TOC Pills */
+    .toc-strip {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 36px;
+    }
+
+    .toc-pill {
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--slate);
+      transition: all 0.2s ease;
+    }
+
+    .toc-pill:hover {
+      border-color: var(--teal);
+      color: var(--teal);
+      background: #fff;
+    }
+
+    /* Policy Content Cards */
+    .policy-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding-bottom: 56px;
+    }
+
+    .policy-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px 30px;
+      box-shadow: var(--shadow-sm);
+      scroll-margin-top: 90px;
+    }
+
+    .policy-card-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .sec-num {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      background: var(--navy);
+      color: #fff;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .policy-card h2 {
+      font-size: 1.24rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .policy-card p {
+      color: var(--slate);
+      font-size: 0.96rem;
+      margin-bottom: 14px;
+    }
+
+    .policy-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      margin-top: 8px;
+    }
+
+    .policy-list li {
+      position: relative;
+      padding-left: 24px;
+      color: var(--slate);
+      font-size: 0.95rem;
+    }
+
+    .policy-list li::before {
+      content: '✔';
+      position: absolute;
+      left: 0;
+      top: 1px;
+      color: var(--teal);
+      font-weight: 700;
+      font-size: 0.85rem;
+    }
+
+    .policy-list strong {
+      color: var(--navy);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.84rem;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      color: var(--navy);
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+
+    /* Callout Boxes */
+    .callout-teal {
+      margin-top: 16px;
+      background: var(--bg-soft);
+      border: 1px solid rgba(13, 148, 136, 0.28);
+      border-left: 4px solid var(--teal);
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 0.9rem;
+      color: var(--slate);
+    }
+
+    .deletion-box {
+      margin-top: 14px;
+      background: var(--danger-tint);
+      border: 1px solid rgba(220, 38, 38, 0.22);
+      border-left: 4px solid var(--danger);
+      border-radius: 12px;
+      padding: 15px 18px;
+      font-size: 0.94rem;
+      color: var(--navy);
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--bg-soft);
+      color: var(--navy);
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: all 0.2s ease;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--teal);
+      color: var(--teal);
+      background: #fff;
+      transform: translateY(-1px);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--bg-soft);
+      padding: 34px 0 42px;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-bottom: 10px;
+      font-weight: 500;
+      color: var(--slate);
+    }
+
+    .footer-links a:hover {
+      color: var(--teal);
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .pillars-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .policy-card {
+        padding: 22px 20px;
+      }
+
+      .nav-cta {
+        display: none;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
   </style>
 </head>
+
 <body>
-  <div class="container">
-    <a class="back" href="./index.html">&larr; Back to Apno Hisab</a>
-    <div class="card">
-      <h1>Privacy Policy</h1>
-      <p class="date">Last updated: December 19, 2026 &bull; App: Apno Hisab: Auto Spend &amp; Khata (v2.2.0)</p>
+  <div class="bg-glow"></div>
 
-      <p>Apno Hisab is built as a privacy-first, ad-free personal finance and Khata app. We do not sell your data, show third-party ads, or upload your raw SMS messages or raw notifications to any server.</p>
-
-      <h2>1. On-Device SMS &amp; Notification Parsing</h2>
-      <ul>
-        <li>When you grant <strong>SMS permissions</strong> or <strong>Notification Access</strong>, Apno Hisab parses incoming financial debit alerts <strong>100% locally on your Android device</strong>.</li>
-        <li>OTPs, verification codes, promotional offers, loan ads, refunds, and incoming credits are ignored and discarded immediately on-device.</li>
-        <li><strong>Zero raw text in cloud:</strong> Raw SMS bodies and raw notification strings are never stored in or uploaded to our database.</li>
-      </ul>
-
-      <h2>2. Data Stored in Your Private Cloud Account</h2>
-      <p>To enable backup and sync for your signed-in account, only structured financial fields you create or confirm are stored in Supabase (PostgreSQL) protected by strict per-user Row Level Security (<code>auth.uid()::text = user_id</code>):</p>
-      <ul>
-        <li>Authentication email / user ID (via Google OAuth or Email OTP)</li>
-        <li>Structured transaction details: amount, merchant name, category, payment mode, optional card last 4 digits, date, and source tag</li>
-        <li>Accounts, budgets, EMIs/subscriptions, and Udhaar entries you maintain</li>
-      </ul>
-
-      <h2>3. No Sharing, No Ads, No Trackers</h2>
-      <p>We do not integrate advertising SDKs, analytics trackers, or sell/share financial records with third parties or credit agencies.</p>
-
-      <h2>4. Account &amp; Data Deletion</h2>
-      <p>You can permanently delete your account and <strong>all associated cloud data</strong> (across all 6 tables plus your login account) anytime directly inside the app:</p>
-      <p><strong>Top Profile Avatar &rarr; Delete My Account &amp; Data</strong></p>
-
-      <h2>5. Contact</h2>
-      <p>For privacy questions or support regarding Apno Hisab, please contact the developer via the release repository or support link provided on the download page.</p>
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container nav-inner">
+      <a href="./index.html" class="brand">
+        <img src="./logo.png" alt="Apno Hisab Logo" />
+        <span class="font-heading">Apno <em>Hisab</em></span>
+      </a>
+      <div class="nav-actions">
+        <a href="./index.html" class="back-link">← Back to Apno Hisab</a>
+        <a href="https://github.com/prashiv-creator/apno-hisab-web/releases/download/v2.2.0/ApnoHisab-v2.2.0.apk"
+          class="nav-cta js-apk-link">
+          Download APK
+        </a>
+      </div>
     </div>
-  </div>
+  </header>
+
+  <!-- Policy Header -->
+  <main class="container">
+    <section class="policy-hero reveal visible">
+      <div class="trust-pill">
+        <span>🔒</span>
+        <span>Privacy-First • Zero Ads • On-Device Parsing</span>
+      </div>
+
+      <h1>Privacy Policy</h1>
+
+      <p class="meta-line">
+        Last updated: <strong>December 19, 2026</strong> &bull; App: <strong>Apno Hisab: Auto Spend &amp; Khata (<span
+            class="js-app-ver">v2.2.0</span>)</strong>
+      </p>
+
+      <p class="intro-lead">
+        Apno Hisab is built as a privacy-first, ad-free personal finance and Khata app. We do not sell your data, show
+        third-party ads, or upload your raw SMS messages or raw notifications to any server.
+      </p>
+
+      <!-- 3-Second Privacy Summary -->
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <div class="pillar-icon">📱</div>
+          <h3>100% On-Device Parsing</h3>
+          <p>SMS and UPI notifications are parsed locally on your phone. Raw message text never leaves your device.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon">🚫</div>
+          <h3>Zero Ads or Trackers</h3>
+          <p>No advertising SDKs, no third-party analytics trackers, and zero data sharing with lenders or agencies.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon">🗑️</div>
+          <h3>1-Tap Full Deletion</h3>
+          <p>Permanently wipe your login account and all cloud records anytime directly from your Profile menu.</p>
+        </div>
+      </div>
+
+      <!-- Quick Jump Links -->
+      <nav class="toc-strip" aria-label="Policy sections">
+        <a href="#on-device" class="toc-pill">1. On-Device Parsing</a>
+        <a href="#cloud-data" class="toc-pill">2. Private Cloud Data</a>
+        <a href="#no-sharing" class="toc-pill">3. No Ads or Sharing</a>
+        <a href="#deletion" class="toc-pill">4. Account Deletion</a>
+        <a href="#contact" class="toc-pill">5. Contact</a>
+      </nav>
+    </section>
+
+    <!-- Policy Sections -->
+    <section class="policy-stack">
+      <!-- Section 1 -->
+      <article class="policy-card reveal" id="on-device">
+        <div class="policy-card-head">
+          <div class="sec-num">1</div>
+          <h2>On-Device SMS &amp; Notification Parsing</h2>
+        </div>
+        <ul class="policy-list">
+          <li>When you grant <strong>SMS permissions</strong> or <strong>Notification Access</strong>, Apno Hisab parses
+            incoming financial debit alerts <strong>100% locally on your Android device</strong>.</li>
+          <li>OTPs, verification codes, promotional offers, loan ads, refunds, and incoming credits are ignored and
+            discarded immediately on-device.</li>
+          <li><strong>Zero raw text in cloud:</strong> Raw SMS bodies and raw notification strings are never stored in
+            or uploaded to our database.</li>
+        </ul>
+      </article>
+
+      <!-- Section 2 -->
+      <article class="policy-card reveal" id="cloud-data">
+        <div class="policy-card-head">
+          <div class="sec-num">2</div>
+          <h2>Data Stored in Your Private Cloud Account</h2>
+        </div>
+        <p>
+          To enable backup and sync for your signed-in account, only structured financial fields you create or confirm
+          are stored in Supabase (PostgreSQL), protected by strict per-user Row Level Security
+          (<code>auth.uid()::text = user_id</code>):
+        </p>
+        <ul class="policy-list">
+          <li><strong>Authentication identity:</strong> Email address and unique user ID (via Native Google Sign-In or
+            6-digit Email OTP).</li>
+          <li><strong>Structured transaction details:</strong> Amount, merchant name, category, payment mode, optional
+            card last 4 digits, date, and source tag.</li>
+          <li><strong>Personal workspace records:</strong> Accounts, monthly budgets, EMIs/subscriptions, and Udhaar
+            entries you maintain.</li>
+        </ul>
+        <div class="callout-teal">
+          <strong>Strict Isolation:</strong> Database-level Row Level Security ensures that only your authenticated
+          session can read, edit, or delete your records.
+        </div>
+      </article>
+
+      <!-- Section 3 -->
+      <article class="policy-card reveal" id="no-sharing">
+        <div class="policy-card-head">
+          <div class="sec-num">3</div>
+          <h2>No Sharing, No Ads, No Trackers</h2>
+        </div>
+        <p>
+          We do not integrate advertising SDKs, third-party analytics trackers, or sell/share financial records with
+          third parties, marketers, or credit agencies. Your personal spending and Khata data stays strictly yours.
+        </p>
+      </article>
+
+      <!-- Section 4 -->
+      <article class="policy-card reveal" id="deletion">
+        <div class="policy-card-head">
+          <div class="sec-num">4</div>
+          <h2>Account &amp; Data Deletion</h2>
+        </div>
+        <p>
+          You can permanently delete your account and <strong>all associated cloud data</strong> (across all 6 database
+          tables plus your authentication account) anytime directly inside the app:
+        </p>
+        <div class="deletion-box">
+          <span>⚙️</span>
+          <span>Top Profile Avatar &rarr; Delete My Account &amp; Data</span>
+        </div>
+      </article>
+
+      <!-- Section 5 -->
+      <article class="policy-card reveal" id="contact">
+        <div class="policy-card-head">
+          <div class="sec-num">5</div>
+          <h2>Contact &amp; Support</h2>
+        </div>
+        <p>
+          For privacy questions, data inquiries, or support regarding Apno Hisab, please contact the developer directly
+          or visit our official release repository.
+        </p>
+        <div class="contact-actions">
+          <a href="mailto:pra.business123@gmail.com" class="btn-outline">
+            <span>✉️</span>
+            <span>pra.business123@gmail.com</span>
+          </a>
+          <a href="https://github.com/prashiv-creator/apno-hisab-web/releases" target="_blank" rel="noopener"
+            class="btn-outline">
+            <span>📦</span>
+            <span>GitHub Releases</span>
+          </a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="nav-container">
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="https://github.com/prashiv-creator/apno-hisab-web/releases" target="_blank" rel="noopener">Release
+          Feed</a>
+        <a href="mailto:pra.business123@gmail.com">Report Missing Bank / Bug</a>
+      </div>
+      <p>© 2026 <strong>Apno Hisab</strong> • Built by <strong>@prashiv</strong> • Made for India 🇮🇳</p>
+    </div>
+  </footer>
+
+  <script>
+    // 1. Navbar elevation on scroll
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 12);
+    }, { passive: true });
+
+    // 2. Scroll reveal animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+    // 3. Auto-sync latest version & APK link from ./version.json
+    fetch('./version.json', { cache: 'no-store' })
+      .then((res) => res.ok ? res.json() : null)
+      .then((data) => {
+        if (!data || !data.latestVersionName || !data.apkUrl) return;
+        const ver = data.latestVersionName.startsWith('v') ? data.latestVersionName : `v${data.latestVersionName}`;
+        document.querySelectorAll('.js-apk-link').forEach((a) => a.setAttribute('href', data.apkUrl));
+        document.querySelectorAll('.js-app-ver').forEach((el) => el.textContent = ver);
+      })
+      .catch(() => { });
+  </script>
 </body>
+
 </html>
