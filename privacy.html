@@ -514,7 +514,7 @@
       <div class="nav-actions">
         <a href="./releases.html" class="back-link">Releases</a>
         <a href="./index.html" class="back-link">← Back to Apno Hisab</a>
-        <a href="https://github.com/prashiv-creator/apno-hisab-web/releases/download/v2.2.0/ApnoHisab-v2.2.0.apk"
+        <a href="https://github.com/prashiv-creator/apno-hisab-web/releases/download/v2.2.1/ApnoHisab-v2.2.1.apk"
           class="nav-cta js-apk-link">
           Download APK
         </a>
@@ -533,8 +533,8 @@
       <h1>Privacy Policy</h1>
 
       <p class="meta-line">
-        Last updated: <strong>December 20, 2026</strong> &bull; App: <strong>Apno Hisab: Auto Spend &amp; Khata (<span
-            class="js-app-ver">v2.2.0</span>)</strong>
+        Last updated: <strong>December 29, 2026</strong> &bull; App: <strong>Apno Hisab: Auto Spend &amp; Khata (<span
+            class="js-app-ver">v2.2.1</span>)</strong>
       </p>
 
       <p class="intro-lead">
@@ -606,8 +606,13 @@
           <li><strong>Local Auto-Category Rules:</strong> Custom merchant-to-category keyword rules you create in
             <em>Vault → Auto-Category Rules</em> are stored exclusively on your device (local <code>AsyncStorage</code>)
             and applied locally during background queue sync, SMS Inbox sync, and Quick Add.</li>
-          <li><strong>Local Preferences:</strong> App lock preference, display theme (System / Light / Dark), and
-            pending offline capture queues remain isolated inside private app storage on your phone.</li>
+          <li><strong>1-Tap Privacy Mode (Eye Toggle):</strong> When you toggle the top-bar Eye button to mask
+            amounts (<code>₹•••••</code>) across Home, Spends, Cards, and Khata+, that preference is stored strictly on
+            your device (local <code>AsyncStorage</code>).</li>
+          <li><strong>Local Preferences &amp; Onboarding State:</strong> App lock preference, display theme (System /
+            Light / Dark), app language (English / Hinglish / हिंदी), preferred currency (INR, USD, EUR, GBP, AED,
+            CAD), intro completion flags, and pending offline capture queues remain isolated inside private app storage
+            on your phone.</li>
         </ul>
       </article>
 
@@ -623,8 +628,8 @@
           (<code>auth.uid()::text = user_id</code>):
         </p>
         <ul class="policy-list">
-          <li><strong>Authentication identity:</strong> Email address and unique user ID (via Native Google Sign-In or
-            6-digit Email OTP).</li>
+          <li><strong>Authentication identity:</strong> Email address, unique user ID, optional display name, and
+            onboarding completion flag (via Native Google Sign-In or 6-digit Email OTP).</li>
           <li><strong>Structured transaction details:</strong> Amount, merchant name, category, payment mode, optional
             card last 4 digits, date, and source tag.</li>
           <li><strong>Personal workspace records:</strong> Accounts, monthly budgets, EMIs/subscriptions, and Udhaar
@@ -660,7 +665,7 @@
         </p>
         <div class="deletion-box">
           <span>⚙️</span>
-          <span>Top Profile Avatar &rarr; Delete My Account &amp; Data</span>
+          <span>Top Profile Avatar &rarr; Privacy &amp; account &rarr; Delete my account &amp; data</span>
         </div>
       </article>
 
