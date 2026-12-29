@@ -1359,43 +1359,43 @@
         <article class="feature-card reveal">
           <div class="f-icon">⚡</div>
           <h3>Auto-SMS + UPI Capture</h3>
-          <p>Captures debit alerts locally even when the app is closed, with strict OTP/promo filtering and ±2 min smart
+          <p>Captures debit alerts locally even when the app is closed, with strict OTP/promo filtering and ±5 min smart
             deduplication.</p>
         </article>
 
         <article class="feature-card reveal">
           <div class="f-icon">🔄</div>
-          <h3>Spends ↔ Khata+ Mode</h3>
-          <p>Keep monthly spends, cards &amp; budgets completely separate from EMIs, subscriptions &amp; friends' Udhaar
-            ledger in 1 tap.</p>
+          <h3>4-Tab Home + Khata+ Mode</h3>
+          <p>Clean bottom bar (<strong>Home · Spends · Cards · Vault</strong> + <strong>Khata+</strong>) separating daily
+            spends, Month-End Pace &amp; Payment Mode Mix from EMIs &amp; Udhaar.</p>
+        </article>
+
+        <article class="feature-card reveal">
+          <div class="f-icon">👁️</div>
+          <h3>1-Tap Privacy Mode (Eye Toggle)</h3>
+          <p>Hide all rupee amounts (<strong>₹•••••</strong>) globally across every tab with the top-bar eye button —
+            charts and percentages stay visible, saved persistently.</p>
+        </article>
+
+        <article class="feature-card reveal">
+          <div class="f-icon">🧭</div>
+          <h3>4-Slide Hybrid Intro &amp; Setup</h3>
+          <p>Trust-building privacy &amp; Dual-Mode intro before login, followed by Language, Currency, Budget &amp;
+            Permissions setup. Replay anytime via <em>Profile → Intro Apno Hisab</em>.</p>
         </article>
 
         <article class="feature-card reveal">
           <div class="f-icon">🔐</div>
-          <h3>Biometric / PIN App Lock</h3>
-          <p>Protect your financial data with native Fingerprint, Face Unlock, or Device PIN — auto-locks on launch and
-            after 10s in background.</p>
+          <h3>Biometric Lock &amp; Auto Rules</h3>
+          <p>Native Fingerprint / Face / PIN App Lock (auto-locks after 10s in background) plus custom on-device
+            Auto-Category keyword rules.</p>
         </article>
 
         <article class="feature-card reveal">
-          <div class="f-icon">🏷️</div>
-          <h3>Auto-Category Rules</h3>
-          <p>Save custom merchant keywords (like <em>chai</em>, <em>dmart</em>, <em>netflix</em>) locally in Vault —
-            auto-applied across SMS, UPI, Inbox sync &amp; Quick Add.</p>
-        </article>
-
-        <article class="feature-card reveal">
-          <div class="f-icon">🛡</div>
-          <h3>100% On-Device Privacy</h3>
-          <p>Raw SMS &amp; notification text never leaves your phone. Secured with Native Google Sign-In, 6-digit Email
-            OTP &amp; per-user cloud RLS.</p>
-        </article>
-
-        <article class="feature-card reveal">
-          <div class="f-icon">💳</div>
-          <h3>Smart Alerts &amp; Vault Control</h3>
-          <p>30% CIBIL utilization warnings, 75%/90% budget alerts, System/Light/Dark Mode, CSV statement export &amp;
-            1-tap account deletion.</p>
+          <div class="f-icon">🌍</div>
+          <h3>Multi-Language &amp; Currency</h3>
+          <p>Switch between <strong>English, Hinglish &amp; हिंदी</strong> and <strong>INR, USD, EUR, GBP, AED &amp;
+              CAD</strong> with sleek popup pickers and 1-tap CSV export.</p>
         </article>
       </div>
     </div>
@@ -1417,9 +1417,41 @@
       </div>
 
       <div class="gallery-track reveal" id="galleryTrack">
-        <article class="shot-card" data-caption="Spends Mode — Auto-captured UPI, Bank &amp; Card spends">
+        <article class="shot-card" data-caption="4-Slide Intro — 100% On-Device Privacy &amp; 1-Tap Privacy Mode">
           <div class="shot-bezel">
-            <img src="./screenshots/spends.png" alt="Apno Hisab Spends Mode screenshot" loading="lazy"
+            <img src="./screenshots/intro-privacy.jpg" alt="Apno Hisab 4-Slide Intro Privacy screen" loading="lazy"
+              onerror="this.parentElement.classList.add('img-missing')" />
+            <div class="shot-fallback">
+              <strong>intro-privacy.jpg</strong>
+              <span>Add screenshot in /screenshots/</span>
+            </div>
+          </div>
+          <div class="shot-meta">
+            <h3>4-Slide Intro</h3>
+            <span class="shot-badge">Step 1 of 4</span>
+          </div>
+          <p class="shot-desc">100% on-device privacy, 1-Tap Privacy Mode &amp; biometric lock preview. Replayable anytime.</p>
+        </article>
+
+        <article class="shot-card" data-caption="Spends Tab — All | Expense | Income, Category Totals &amp; Day-Grouped Feed">
+          <div class="shot-bezel">
+            <img src="./screenshots/spends-summary.jpg" alt="Apno Hisab redesigned Spends tab screenshot" loading="lazy"
+              onerror="this.parentElement.classList.add('img-missing')" />
+            <div class="shot-fallback">
+              <strong>spends-summary.jpg</strong>
+              <span>Add screenshot in /screenshots/</span>
+            </div>
+          </div>
+          <div class="shot-meta">
+            <h3>Spends Summary</h3>
+            <span class="shot-badge">New UI</span>
+          </div>
+          <p class="shot-desc">All / Expense / Income toggle, category totals, daily average &amp; day-grouped entries.</p>
+        </article>
+
+        <article class="shot-card" data-caption="Home Analytics — Monthly Budget, Pace Pill &amp; Charts">
+          <div class="shot-bezel">
+            <img src="./screenshots/spends.png" alt="Apno Hisab Home Analytics screenshot" loading="lazy"
               onerror="this.parentElement.classList.add('img-missing')" />
             <div class="shot-fallback">
               <strong>spends.png</strong>
@@ -1427,10 +1459,10 @@
             </div>
           </div>
           <div class="shot-meta">
-            <h3>Spends Mode</h3>
+            <h3>Home Analytics</h3>
             <span class="shot-badge">Auto-Track</span>
           </div>
-          <p class="shot-desc">Monthly budget bar, UPI/SMS debit feed and top-right Profile sync avatar.</p>
+          <p class="shot-desc">Monthly budget bar, Month-End Pace, Eye privacy toggle &amp; top-right Profile avatar.</p>
         </article>
 
         <article class="shot-card" data-caption="Khata+ Mode — Isolated EMIs, Subscriptions &amp; Udhaar">
@@ -1481,6 +1513,22 @@
           </div>
           <p class="shot-desc">Biometric App Lock, Auto-Category Rules, SMS/Notification engines &amp; CSV export.</p>
         </article>
+
+        <article class="shot-card" data-caption="Privacy &amp; Account Card — Policy, Log Out &amp; Delete Data">
+          <div class="shot-bezel">
+            <img src="./screenshots/privacy-account.jpg" alt="Apno Hisab Privacy and Account card screenshot" loading="lazy"
+              onerror="this.parentElement.classList.add('img-missing')" />
+            <div class="shot-fallback">
+              <strong>privacy-account.jpg</strong>
+              <span>Add screenshot in /screenshots/</span>
+            </div>
+          </div>
+          <div class="shot-meta">
+            <h3>Privacy &amp; Account</h3>
+            <span class="shot-badge">Control</span>
+          </div>
+          <p class="shot-desc">Clean rounded card for Privacy policy, Log out, and permanent account &amp; data deletion.</p>
+        </article>
       </div>
 
       <div class="gallery-dots" id="galleryDots" aria-label="Slide indicators">
@@ -1488,6 +1536,9 @@
         <button class="gallery-dot" type="button" aria-label="Slide 2"></button>
         <button class="gallery-dot" type="button" aria-label="Slide 3"></button>
         <button class="gallery-dot" type="button" aria-label="Slide 4"></button>
+        <button class="gallery-dot" type="button" aria-label="Slide 5"></button>
+        <button class="gallery-dot" type="button" aria-label="Slide 6"></button>
+        <button class="gallery-dot" type="button" aria-label="Slide 7"></button>
       </div>
     </div>
   </section>

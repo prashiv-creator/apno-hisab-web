@@ -3,5 +3,5 @@
   "latestVersionName": "2.2.1",
   "apkUrl": "https://github.com/prashiv-creator/apno-hisab-web/releases/download/v2.2.1/ApnoHisab-v2.2.1.apk",
   "forceUpdate": true,
-  "changelog": "Added Biometric / Fingerprint App Lock, Auto-Category Rules, Dark Mode Profile sheet, Editable Display Name, and 1-tap Bug Report & Share."
+  "changelog": "Added 1-Tap Privacy Mode (Eye Toggle), 4-Slide Hybrid Intro & Replay, redesigned Spends tab, upgraded Home Analytics, Privacy & Account card, Multi-Language & Multi-Currency, Biometric App Lock, and Auto-Category Rules."
 }
