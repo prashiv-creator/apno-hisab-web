@@ -583,8 +583,11 @@
           <h2>On-Device SMS &amp; Notification Parsing</h2>
         </div>
         <ul class="policy-list">
-          <li>When you grant <strong>SMS permissions</strong> or <strong>Notification Access</strong>, Apno Hisab parses
-            incoming financial debit alerts <strong>100% locally on your Android device</strong>.</li>
+          <li><strong>Google Play Store Edition:</strong> Uses <strong>Android Notification Access only</strong> to
+            parse payment debit notifications locally on your device. No <code>READ_SMS</code> or
+            <code>RECEIVE_SMS</code> permissions are declared or requested.</li>
+          <li>When you grant <strong>Notification Access</strong> (or SMS permissions on non-Play editions), Apno Hisab
+            parses incoming financial debit alerts <strong>100% locally on your Android device</strong>.</li>
           <li>OTPs, verification codes, promotional offers, loan ads, refunds, and incoming credits are ignored and
             discarded immediately on-device.</li>
           <li><strong>Zero raw text in cloud:</strong> Raw SMS bodies and raw notification strings are never stored in
@@ -654,19 +657,26 @@
       </article>
 
       <!-- Section 5 -->
-      <article class="policy-card reveal" id="deletion">
+      <article class="policy-card reveal" id="account-deletion">
+        <span id="deletion" style="display:block;position:relative;top:-80px;"></span>
         <div class="policy-card-head">
           <div class="sec-num">5</div>
           <h2>Account &amp; Data Deletion</h2>
         </div>
         <p>
-          You can permanently delete your account and <strong>all associated cloud data</strong> (across all 6 database
+          You can permanently delete your account and <strong>all associated cloud data</strong> (across all database
           tables plus your authentication account) anytime directly inside the app:
         </p>
         <div class="deletion-box">
           <span>⚙️</span>
           <span>Top Profile Avatar &rarr; Privacy &amp; account &rarr; Delete my account &amp; data</span>
         </div>
+        <p style="margin-top:12px;">
+          <strong>Email Deletion Request:</strong> If you no longer have access to the app, email
+          <a href="mailto:pra.business123@gmail.com" style="color:var(--teal);font-weight:700;">pra.business123@gmail.com</a>
+          from your registered email address with the subject <code>Delete My Apno Hisab Account</code>. We permanently
+          delete your account and all associated cloud records within <strong>7 business days</strong>.
+        </p>
       </article>
 
       <!-- Section 6 -->
