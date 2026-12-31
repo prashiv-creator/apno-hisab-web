@@ -710,6 +710,309 @@
       color: var(--slate);
     }
 
+    /* Interactive Showcase Section (converted from Showcase.tsx) */
+    .showcase-section {
+      background: #FFFFFF;
+      border-top: 1px solid var(--border);
+    }
+
+    .showcase-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 32px;
+    }
+
+    .showcase-tabs {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      padding: 4px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #FAFAFA;
+    }
+
+    .showcase-tab {
+      border: none;
+      background: transparent;
+      color: var(--slate);
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .showcase-tab:hover {
+      color: var(--navy);
+    }
+
+    .showcase-tab.active {
+      background: var(--navy);
+      color: #FFFFFF;
+    }
+
+    .showcase-panel {
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: #FAFAFA;
+      padding: 36px;
+    }
+
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.85fr;
+      gap: 36px;
+      align-items: center;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+
+    .showcase-grid.fading {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+
+    .showcase-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(1.5rem, 2.8vw, 2rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: var(--navy);
+      margin-bottom: 12px;
+      line-height: 1.2;
+    }
+
+    .showcase-desc {
+      color: var(--slate);
+      font-size: 1rem;
+      line-height: 1.6;
+      margin-bottom: 22px;
+    }
+
+    .showcase-points {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .showcase-points li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.93rem;
+      color: var(--navy);
+      font-weight: 500;
+    }
+
+    .showcase-check {
+      flex-shrink: 0;
+      width: 20px;
+      height: 20px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      color: var(--teal);
+      font-size: 0.72rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+    }
+
+    .showcase-snapshot {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: #FFFFFF;
+      padding: 24px;
+    }
+
+    .showcase-snapshot-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .showcase-stat-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 13px 0;
+      border-top: 1px solid var(--border);
+      gap: 12px;
+    }
+
+    .showcase-stat-row:first-of-type {
+      border-top: none;
+      padding-top: 4px;
+    }
+
+    .showcase-stat-row:last-of-type {
+      padding-bottom: 2px;
+    }
+
+    .showcase-stat-k {
+      font-size: 0.9rem;
+      color: var(--slate);
+    }
+
+    .showcase-stat-v {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+    }
+
+    @media (max-width: 860px) {
+      .showcase-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      .showcase-panel {
+        padding: 22px;
+      }
+
+      .showcase-tab {
+        padding: 7px 12px;
+        font-size: 0.82rem;
+      }
+    }
+
+    /* Testimonials & FAQ Sections (converted from minimal) */
+    .testimonials-section {
+      background: #FAFAFA;
+      border-top: 1px solid var(--border);
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 36px;
+    }
+
+    .testimonial-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .testimonial-quote {
+      font-size: 0.94rem;
+      line-height: 1.65;
+      color: var(--navy);
+    }
+
+    .testimonial-author {
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+    }
+
+    .testimonial-author strong {
+      display: block;
+      font-size: 0.92rem;
+      color: var(--navy);
+    }
+
+    .testimonial-author span {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .faq-section {
+      background: #FFFFFF;
+      border-top: 1px solid var(--border);
+    }
+
+    .faq-wrap {
+      max-width: 780px;
+      margin: 36px auto 0;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: #FFFFFF;
+      overflow: hidden;
+    }
+
+    .faq-item {
+      border-top: 1px solid var(--border);
+    }
+
+    .faq-item:first-child {
+      border-top: none;
+    }
+
+    .faq-q {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 18px 22px;
+      border: none;
+      background: transparent;
+      text-align: left;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.97rem;
+      font-weight: 700;
+      color: var(--navy);
+      cursor: pointer;
+    }
+
+    .faq-q:hover {
+      background: #FAFAFA;
+    }
+
+    .faq-plus {
+      flex-shrink: 0;
+      font-size: 1.25rem;
+      font-weight: 500;
+      color: var(--muted);
+      line-height: 1;
+      transition: transform 0.2s ease;
+    }
+
+    .faq-item.open .faq-plus {
+      transform: rotate(45deg);
+      color: var(--navy);
+    }
+
+    .faq-a {
+      display: none;
+      padding: 0 22px 18px;
+      font-size: 0.92rem;
+      line-height: 1.65;
+      color: var(--slate);
+    }
+
+    .faq-item.open .faq-a {
+      display: block;
+    }
+
+    @media (max-width: 860px) {
+      .testimonials-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
     /* Screenshots Horizontal Gallery */
     .gallery-section {
       background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
@@ -792,20 +1095,94 @@
       box-shadow: 0 22px 44px rgba(15, 23, 42, 0.12);
     }
 
+    .gallery-stage {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .gallery-stage .gallery-track {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .gallery-side-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 12;
+      width: 46px;
+      height: 46px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.96);
+      color: var(--navy);
+      font-size: 28px;
+      line-height: 1;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 10px 26px rgba(15, 23, 42, 0.14);
+      backdrop-filter: blur(8px);
+      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .gallery-side-btn.left {
+      left: -18px;
+    }
+
+    .gallery-side-btn.right {
+      right: -18px;
+    }
+
+    .gallery-side-btn:hover {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #fff;
+      transform: translateY(-50%) scale(1.06);
+    }
+
+    .gallery-side-btn:active {
+      transform: translateY(-50%) scale(0.96);
+    }
+
+    @media (max-width: 768px) {
+      .gallery-side-btn {
+        width: 38px;
+        height: 38px;
+        font-size: 24px;
+      }
+
+      .gallery-side-btn.left {
+        left: 6px;
+      }
+
+      .gallery-side-btn.right {
+        right: 6px;
+      }
+    }
+
     .shot-bezel {
       background: var(--navy);
       border-radius: 22px;
       padding: 7px;
-      aspect-ratio: 9 / 19.2;
+      aspect-ratio: 9 / 16;
       overflow: hidden;
       position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       margin-bottom: 14px;
     }
 
     .shot-bezel img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      object-fit: contain;
+      object-position: center;
+      background: #F8FAFC;
       border-radius: 16px;
       display: block;
       transition: transform 0.35s ease;
@@ -1127,8 +1504,111 @@
         bottom: 12px;
       }
 
-      .nav-links a:not(.nav-cta) {
+      .nav-links {
         display: none;
+      }
+
+      .nav-actions-mobile {
+        display: flex !important;
+      }
+
+      .nav-inner {
+        height: 62px;
+        gap: 10px;
+      }
+
+      .brand {
+        font-size: 1.02rem;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+
+      .brand img {
+        width: 32px;
+        height: 32px;
+      }
+    }
+
+    .nav-actions-mobile {
+      display: none;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .nav-cta-sm {
+      padding: 7px 12px;
+      border-radius: 9px;
+      background: var(--navy);
+      color: #fff !important;
+      font-weight: 600;
+      font-size: 0.8rem;
+      white-space: nowrap;
+    }
+
+    .nav-toggle {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--navy);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.15rem;
+      line-height: 1;
+      cursor: pointer;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .nav-toggle:hover {
+      background: var(--bg-soft);
+      border-color: var(--teal);
+    }
+
+    .mobile-menu {
+      display: none;
+      border-top: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      padding: 12px 20px 18px;
+    }
+
+    .mobile-menu.open {
+      display: block;
+    }
+
+    .mobile-menu a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 11px 4px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--navy);
+      border-bottom: 1px solid rgba(226, 232, 240, 0.65);
+    }
+
+    .mobile-menu a:last-child {
+      border-bottom: none;
+    }
+
+    .mobile-menu a.mobile-cta {
+      margin-top: 12px;
+      justify-content: center;
+      padding: 12px 16px;
+      border-radius: 11px;
+      background: var(--navy);
+      color: #fff !important;
+      font-weight: 600;
+      border-bottom: none;
+    }
+
+    @media (min-width: 901px) {
+      .mobile-menu {
+        display: none !important;
       }
     }
 
@@ -1178,13 +1658,29 @@
       <nav class="nav-links">
         <a href="#features">Features</a>
         <a href="#install">How to Install</a>
-         <a href="./releases.html">Releases</a>
+        <a href="./releases.html">Releases</a>
         <a href="./privacy.html">Privacy Policy</a>
         <a href="https://github.com/prashiv-creator/apno-hisab-web/releases/download/v2.2.0/ApnoHisab-v2.2.0.apk"
           class="nav-cta js-apk-link">
           Download APK
         </a>
       </nav>
+      <div class="nav-actions-mobile">
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
+          ☰
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+      <a href="#features">Features <span>›</span></a>
+      <a href="#screenshots">Screenshots <span>›</span></a>
+      <a href="#install">How to Install <span>›</span></a>
+      <a href="./releases.html">Releases <span>›</span></a>
+      <a href="./privacy.html">Privacy Policy <span>›</span></a>
+      <a href="https://github.com/prashiv-creator/apno-hisab-web/releases/download/v2.2.0/ApnoHisab-v2.2.0.apk"
+        class="mobile-cta js-apk-link">
+        Download Android APK
+      </a>
     </div>
   </header>
 
@@ -1207,10 +1703,10 @@
         </p>
 
         <div class="cta-row">
-          <a href="https://github.com/prashiv-creator/apno-hisab-web/releases/download/v2.2.0/ApnoHisab-v2.2.0.apk"
+          <a href="https://github.com/prashiv-creator/apno-hisab-web/releases/download/v2.3.0/ApnoHisab-v2.3.0.apk"
             class="btn-primary js-apk-link">
             <span>⬇</span>
-            <span class="js-apk-label">Download Android APK (v2.2.0)</span>
+            <span class="js-apk-label">Download Android APK (v2.3.0)</span>
           </a>
           <a href="#install" class="btn-secondary">
             <span>📲</span>
@@ -1401,6 +1897,54 @@
     </div>
   </section>
 
+  <!-- Interactive Mode Showcase -->
+  <section class="section showcase-section" id="showcase">
+    <div class="container">
+      <div class="showcase-head reveal">
+        <div class="section-header" style="margin-bottom:0;">
+          <span class="section-tag">Showcase</span>
+          <h2>Designed for focus and clarity.</h2>
+        </div>
+        <div class="showcase-tabs" role="tablist" aria-label="Workspace modes">
+          <button class="showcase-tab active" type="button" role="tab" aria-selected="true" data-showcase="spends">Spends Mode</button>
+          <button class="showcase-tab" type="button" role="tab" aria-selected="false" data-showcase="khata">Khata+ Mode</button>
+          <button class="showcase-tab" type="button" role="tab" aria-selected="false" data-showcase="vault">Vault &amp; Admin</button>
+        </div>
+      </div>
+
+      <div class="showcase-panel reveal">
+        <div class="showcase-grid" id="showcaseGrid">
+          <div>
+            <h3 class="showcase-title" id="scTitle">Daily expenses with zero noise.</h3>
+            <p class="showcase-desc" id="scDesc">See where money goes across UPI, credit cards, and cash. Self-transfers and bill payments are deduplicated automatically.</p>
+            <ul class="showcase-points" id="scPoints">
+              <li><span class="showcase-check">✓</span><span>Month-end pace indicator &amp; safe daily spend</span></li>
+              <li><span class="showcase-check">✓</span><span>Day-grouped chronological transaction feed</span></li>
+              <li><span class="showcase-check">✓</span><span>Category donut &amp; weekly burn trends</span></li>
+            </ul>
+          </div>
+          <div class="showcase-snapshot">
+            <div class="showcase-snapshot-label">Live Snapshot</div>
+            <div id="scStats">
+              <div class="showcase-stat-row">
+                <span class="showcase-stat-k">UPI &amp; Bank</span>
+                <span class="showcase-stat-v">₹12,340</span>
+              </div>
+              <div class="showcase-stat-row">
+                <span class="showcase-stat-k">Credit Cards</span>
+                <span class="showcase-stat-v">₹6,110</span>
+              </div>
+              <div class="showcase-stat-row">
+                <span class="showcase-stat-k">Ignored Transfers</span>
+                <span class="showcase-stat-v">₹9,110</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- App Screenshots Gallery -->
   <section class="section gallery-section" id="screenshots">
     <div class="container">
@@ -1410,13 +1954,11 @@
           <h2>Clean UI, zero clutter</h2>
           <p>Swipe or click to inspect real Android screens — from daily spends to Khata+, Dark Mode and Vault.</p>
         </div>
-        <div class="gallery-controls" aria-label="Gallery navigation">
-          <button class="gallery-btn" id="galPrev" type="button" aria-label="Previous screenshot">←</button>
-          <button class="gallery-btn" id="galNext" type="button" aria-label="Next screenshot">→</button>
-        </div>
       </div>
 
-      <div class="gallery-track reveal" id="galleryTrack">
+      <div class="gallery-stage reveal">
+        <button class="gallery-side-btn left" id="galPrev" type="button" aria-label="Previous screenshot">‹</button>
+        <div class="gallery-track" id="galleryTrack">
         <article class="shot-card" data-caption="4-Slide Intro — 100% On-Device Privacy &amp; 1-Tap Privacy Mode">
           <div class="shot-bezel">
             <img src="./screenshots/intro-privacy.jpg" alt="Apno Hisab 4-Slide Intro Privacy screen" loading="lazy"
@@ -1529,6 +2071,8 @@
           </div>
           <p class="shot-desc">Clean rounded card for Privacy policy, Log out, and permanent account &amp; data deletion.</p>
         </article>
+        </div>
+        <button class="gallery-side-btn right" id="galNext" type="button" aria-label="Next screenshot">›</button>
       </div>
 
       <div class="gallery-dots" id="galleryDots" aria-label="Slide indicators">
@@ -1607,6 +2151,79 @@
           <span>⬇</span>
           <span class="js-apk-label">Download Android APK (v2.2.0)</span>
         </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Testimonials</span>
+        <h2>Trusted by early testers across India.</h2>
+      </div>
+      <div class="testimonials-grid reveal">
+        <figure class="testimonial-card">
+          <blockquote class="testimonial-quote">&ldquo;Finally an expense tracker that does not spam loan offers or ask to read my entire inbox on a cloud server.&rdquo;</blockquote>
+          <figcaption class="testimonial-author">
+            <strong>Rohan Kulkarni</strong>
+            <span>Software Engineer • Pune</span>
+          </figcaption>
+        </figure>
+        <figure class="testimonial-card">
+          <blockquote class="testimonial-quote">&ldquo;Separating Udhaar and EMIs into Khata+ made my monthly budget chart actually make sense for the first time.&rdquo;</blockquote>
+          <figcaption class="testimonial-author">
+            <strong>Ananya Verma</strong>
+            <span>Product Designer • Bengaluru</span>
+          </figcaption>
+        </figure>
+        <figure class="testimonial-card">
+          <blockquote class="testimonial-quote">&ldquo;The 1-tap Privacy Mode eye toggle and FLAG_SECURE blocker are small details that show real respect for users.&rdquo;</blockquote>
+          <figcaption class="testimonial-author">
+            <strong>Karan Mehta</strong>
+            <span>Founder • Jaipur</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq-section" id="faq">
+    <div class="container">
+      <div class="section-header reveal" style="text-align:center; margin-left:auto; margin-right:auto;">
+        <span class="section-tag">FAQ</span>
+        <h2>Common questions</h2>
+      </div>
+      <div class="faq-wrap reveal">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">
+            <span>Does Apno Hisab upload my bank SMS or raw notifications?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-a">No. All parsing happens locally on your Android device. Only structured details you choose to save (amount, merchant, category, date) are stored in your private account.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>Is it really free with zero ads?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-a">Yes. Apno Hisab has no ad SDKs, no sponsored loan cards, and no behavioral tracking. Core expense tracking, cards, EMIs, Udhaar, and Vault exports are all free.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>What is the difference between the Play Store and Direct edition?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-a">The Google Play edition uses optional Notification Access only (zero SMS permissions declared). The Direct APK edition additionally supports optional on-device SMS parsing.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>Can I delete my account and data permanently?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-a">Yes. Go to Profile → Privacy &amp; account → Delete my account &amp; data inside the app for instant removal, or email pra.business123@gmail.com anytime.</div>
+        </div>
       </div>
     </div>
   </section>
@@ -1781,6 +2398,134 @@
     });
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+      if (e.key === 'Escape' && mobileMenu?.classList.contains('open')) closeMobileMenu();
+    });
+
+    // 6. Responsive Mobile Navbar Drawer
+    const navToggle = document.getElementById('navToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    function closeMobileMenu() {
+      if (!mobileMenu || !navToggle) return;
+      mobileMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '☰';
+    }
+
+    navToggle?.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', String(isOpen));
+      navToggle.textContent = isOpen ? '✕' : '☰';
+    });
+
+    mobileMenu?.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', closeMobileMenu);
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!mobileMenu?.classList.contains('open')) return;
+      if (!e.target.closest('#navbar')) closeMobileMenu();
+    });
+
+    // 7. Interactive Showcase Tabs (Spends | Khata+ | Vault & Admin)
+    const showcaseData = {
+      spends: {
+        title: 'Daily expenses with zero noise.',
+        desc: 'See where money goes across UPI, credit cards, and cash. Self-transfers and bill payments are deduplicated automatically.',
+        points: [
+          'Month-end pace indicator & safe daily spend',
+          'Day-grouped chronological transaction feed',
+          'Category donut & weekly burn trends'
+        ],
+        stats: [
+          { k: 'UPI & Bank', v: '₹12,340' },
+          { k: 'Credit Cards', v: '₹6,110' },
+          { k: 'Ignored Transfers', v: '₹9,110' }
+        ]
+      },
+      khata: {
+        title: 'Fixed EMIs and personal Udhaar, isolated.',
+        desc: 'A dedicated workspace so loans, subscriptions, and friends’ balances never distort your daily spending chart.',
+        points: [
+          'Debt-free countdown & EMI-to-income check',
+          'No-cost EMI true cost (fee + 18% GST) calculator',
+          '1-tap WhatsApp reminder with saved UPI link'
+        ],
+        stats: [
+          { k: 'Monthly EMI Load', v: '₹12,200' },
+          { k: 'Lene Hain', v: '₹4,850' },
+          { k: 'Dene Hain', v: '₹1,200' }
+        ]
+      },
+      vault: {
+        title: 'Built-in security and transparent ops.',
+        desc: 'Users control every rule and backup locally. The companion web console handles releases and flags with zero access to user finances.',
+        points: [
+          'Custom auto-lock timer & screenshot blocker',
+          'Offline JSON backup, CSV & formatted PDF export',
+          'Privacy-safe metadata-only Admin Console'
+        ],
+        stats: [
+          { k: 'Raw Text in Cloud', v: '0 bytes' },
+          { k: 'Ad / Tracker SDKs', v: 'None' },
+          { k: 'Languages', v: '3 built-in' }
+        ]
+      }
+    };
+
+    const scTabs = document.querySelectorAll('.showcase-tab');
+    const scGrid = document.getElementById('showcaseGrid');
+    const scTitle = document.getElementById('scTitle');
+    const scDesc = document.getElementById('scDesc');
+    const scPoints = document.getElementById('scPoints');
+    const scStats = document.getElementById('scStats');
+
+    scTabs.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const key = btn.dataset.showcase;
+        const item = showcaseData[key];
+        if (!item || btn.classList.contains('active')) return;
+
+        scTabs.forEach((t) => {
+          const isAct = t === btn;
+          t.classList.toggle('active', isAct);
+          t.setAttribute('aria-selected', String(isAct));
+        });
+
+        scGrid?.classList.add('fading');
+        setTimeout(() => {
+          if (scTitle) scTitle.textContent = item.title;
+          if (scDesc) scDesc.textContent = item.desc;
+          if (scPoints) {
+            scPoints.innerHTML = item.points
+              .map((pt) => `<li><span class="showcase-check">✓</span><span>${pt}</span></li>`)
+              .join('');
+          }
+          if (scStats) {
+            scStats.innerHTML = item.stats
+              .map((s) => `<div class="showcase-stat-row"><span class="showcase-stat-k">${s.k}</span><span class="showcase-stat-v">${s.v}</span></div>`)
+              .join('');
+          }
+          scGrid?.classList.remove('fading');
+        }, 160);
+      });
+    });
+
+    // 8. FAQ Accordion
+    document.querySelectorAll('.faq-item .faq-q').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq-item');
+        if (!item) return;
+        const willOpen = !item.classList.contains('open');
+        document.querySelectorAll('.faq-item').forEach((other) => {
+          other.classList.remove('open');
+          other.querySelector('.faq-q')?.setAttribute('aria-expanded', 'false');
+        });
+        if (willOpen) {
+          item.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
     });
   </script>
 </body>
