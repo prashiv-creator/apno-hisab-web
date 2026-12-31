@@ -4,9 +4,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy â€” Apno Hisab</title>
+  <title>Privacy Policy — Apno Hisab</title>
   <meta name="description"
-    content="Privacy Policy for Apno Hisab (Google Play Edition). 100% on-device SMS &amp; notification parsing, native Biometric App Lock, local Auto-Category Rules, zero ads, and 1-tap full account deletion." />
+    content="Privacy Policy for Apno Hisab (Google Play Edition). 100% on-device notification parsing, native Biometric App Lock, local Auto-Category Rules, zero ads, and 1-tap full account deletion." />
   <meta name="theme-color" content="#0F172A" />
   <link rel="icon" type="image/png" href="./logo.png" />
 
@@ -580,7 +580,7 @@
       <article class="policy-card reveal" id="on-device">
         <div class="policy-card-head">
           <div class="sec-num">1</div>
-          <h2>On-Device SMS &amp; Notification Parsing</h2>
+          <h2>On-Device Notification Parsing</h2>
         </div>
         <ul class="policy-list">
           <li><strong>Notification Access Only:</strong> Apno Hisab (Google Play Edition) uses Android Notification Access to parse payment debit notifications <strong>100% locally on your Android device</strong>.</li>
@@ -732,13 +732,12 @@
 
     document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
 
-    // 3. Auto-sync latest version & APK link from ./version.json
+    // 3. Auto-sync latest version label from ./version.json
     fetch('./version.json', { cache: 'no-store' })
       .then((res) => res.ok ? res.json() : null)
       .then((data) => {
-        if (!data || !data.latestVersionName || !data.apkUrl) return;
+        if (!data || !data.latestVersionName) return;
         const ver = data.latestVersionName.startsWith('v') ? data.latestVersionName : `v${data.latestVersionName}`;
-        document.querySelectorAll('.js-apk-link').forEach((a) => a.setAttribute('href', data.apkUrl));
         document.querySelectorAll('.js-app-ver').forEach((el) => el.textContent = ver);
       })
       .catch(() => { });
