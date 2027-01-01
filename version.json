@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 5,
-  "latestVersionName": "2.3.1",
-  "apkUrl": "https://github.com/prashiv-creator/apno-hisab-web/releases/download/v2.3.1/ApnoHisab-v2.3.1.apk",
+  "latestVersionCode": 4,
+  "latestVersionName": "2.3.0",
+  "apkUrl": "https://github.com/prashiv-creator/apno-hisab-web/releases/download/v2.3.0/ApnoHisab-v2.3.0.apk",
   "forceUpdate": false,
-  "changelog": "v2.3.1 update: On-device Saved SMS & Notification Message preview (Direct APK only), Google Sign-In auto-fallback to browser OAuth, Delete Account local cache wipe, Play Store Notif Live label compliance, and early-month pace fix."
+  "changelog": "v2.3.0 update: On-device Saved SMS & Notification Message preview (Direct APK only), Google Sign-In auto-fallback to browser OAuth, Delete Account local cache wipe, Play Store Notif Live label compliance, and early-month pace fix."
 }
