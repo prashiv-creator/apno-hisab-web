@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 4,
-  "latestVersionName": "2.3.0",
-  "apkUrl": "https://github.com/prashiv-creator/apno-hisab-web/releases/download/v2.3.0/ApnoHisab-v2.3.0.apk",
-  "forceUpdate": true,
-  "changelog": "Major v2.3.0 release: New AH Shield brand logos, Bring Data Import Hub (10 sources + Undo), Free Profile Quick Controls & Love Apno Hisab card, In-App Support Tickets, Live Admin Remote Config, Cards/EMIs/Udhaar Pro, Vault Pro (9 tools), 4-Slide Intro, and 1-Tap Eye Privacy Mode."
+  "latestVersionCode": 5,
+  "latestVersionName": "2.3.1",
+  "apkUrl": "https://github.com/prashiv-creator/apno-hisab-web/releases/download/v2.3.1/ApnoHisab-v2.3.1.apk",
+  "forceUpdate": false,
+  "changelog": "v2.3.1 update: On-device Saved SMS & Notification Message preview (Direct APK only), Google Sign-In auto-fallback to browser OAuth, Delete Account local cache wipe, Play Store Notif Live label compliance, and early-month pace fix."
 }
